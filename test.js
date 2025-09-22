@@ -8,3 +8,7 @@ app.listen(3000, () => {
 app.get("/", (req, res) => {
   res.send("this is my local host");
 });
+
+app.get("/about", (req, res) => {
+  res.semnd("this is the about page");
+});
